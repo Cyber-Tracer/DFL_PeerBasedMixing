@@ -49,7 +49,7 @@ frontend.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Altishofer/DFL_PeerBasedMixing.git
+git clone 
 cd DFL_PeerBasedMixing
 ```
 

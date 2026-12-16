@@ -12,8 +12,50 @@ frontend.
 
 ---
 
+## UnlinkableDFL paper artifacts
+
+Download [UnlinkableDFL-artifacts.zip](artifacts/tdsc-2026/UnlinkableDFL-artifacts.zip?raw=true) and its [SHA-256 file](artifacts/tdsc-2026/UnlinkableDFL-artifacts.zip.sha256). The [artifact directory](artifacts/tdsc-2026/UnlinkableDFL-artifacts) also lets you browse the tables and code on GitHub.
+
+### Download and verify
+
+With Python 3 and either GNU sha256sum or macOS shasum, run the commands below from an empty directory.
+
+```bash
+base=https://raw.githubusercontent.com/Cyber-Tracer/DFL_PeerBasedMixing/main/artifacts/tdsc-2026
+curl -fsSLO "$base/UnlinkableDFL-artifacts.zip"
+curl -fsSLO "$base/UnlinkableDFL-artifacts.zip.sha256"
+# Linux
+sha256sum -c UnlinkableDFL-artifacts.zip.sha256
+# macOS
+# shasum -a 256 -c UnlinkableDFL-artifacts.zip.sha256
+python3 -m zipfile -e UnlinkableDFL-artifacts.zip .
+python3 UnlinkableDFL-artifacts/verify.py
+```
+
+The archive checksum covers the download. The included verifier checks every packaged file against SHA-256 and validates all CSV headers and row counts using the Python standard library.
+
+### Results covered by the artifacts
+
+The 12 CSV tables contain 216 aggregate rows for checking and recreating selected reported summaries from the supplied values.
+
+| Experiments | Results available |
+| --- | --- |
+| EX-1 | Conformance diagnostic counts by load |
+| EX-2 | Selected A2[U] linking success, opportunity baselines and intervals |
+| EX-3e | Paired delivery and round-opening interval changes |
+| EX-5b, EX-9 and EX-9b | Content-linking and learning summary tables |
+| EX-6 | FragKrum accuracy and infeasible-range summaries |
+| EX-7 | Four WAN profiles with timing, accuracy and traffic summaries |
+| EX-8 | Model costs, learning utility and Fedstellar baseline summaries |
+| EX-9 bandwidth | Per-node-round sent bytes and model-origin packet counts |
+
+The [manifest](artifacts/tdsc-2026/UnlinkableDFL-artifacts/MANIFEST.json) records the table schemas and source commits. The platform tar files support source inspection at the pinned S1, S2 and T-E versions. The [offline estimators](artifacts/tdsc-2026/UnlinkableDFL-artifacts/evaluation) support recomputing statistics when run-level inputs are available. End-to-end training, attack execution and re-scoring require the original run environments and inputs.
+
+---
+
 ## Table of Contents
 
+- [UnlinkableDFL paper artifacts](#unlinkabledfl-paper-artifacts)
 - [Features](#features)
 - [Quickstart](#quickstart)
 - [Project Structure](#project-structure)

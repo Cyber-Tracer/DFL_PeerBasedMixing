@@ -1,0 +1,303 @@
+{
+  "status": "public-export",
+  "platform": {
+    "S1": {
+      "commit": "06d10519d8b77709de9203443576d0de137b877d",
+      "tree": "862dee53c9b3439c989ebb78e084c415e284ccd4",
+      "snapshot": "platform/s1-06d1051.tar",
+      "python_files_syntax_checked": 117
+    },
+    "S2": {
+      "commit": "e24f584c74889e52b2213b3fc0a152c80657e880",
+      "tree": "75a59e74fb599a98bd86de05b0572d52afcb8bf9",
+      "snapshot": "platform/s2-e24f584c.tar",
+      "python_files_syntax_checked": 119,
+      "excluded_paths": [
+        "udfl/adapters/nebula.py"
+      ]
+    },
+    "TE": {
+      "commit": "4cae826461c6fe7632307a71b091c71ff888f3b6",
+      "tree": "15399d7670c6c7fafddf45d153e243d8928e8ef7",
+      "snapshot": "platform/te-4cae8264.tar",
+      "python_files_syntax_checked": 119,
+      "excluded_paths": [
+        "udfl/adapters/nebula.py"
+      ]
+    }
+  },
+  "data": {
+    "EX-2": {
+      "file": "data/ex2-a2u-summary.csv",
+      "rows": 6,
+      "columns": [
+        "configuration",
+        "cell",
+        "n_nodes",
+        "view",
+        "cut",
+        "candidate_rule",
+        "score_basis",
+        "post_collection",
+        "trained_a2",
+        "n_test_seeds",
+        "success_pct",
+        "ci95_low_pct",
+        "ci95_high_pct",
+        "pi0_pct",
+        "correct",
+        "scored",
+        "unscored",
+        "test_seed_indices",
+        "source_result_sha256"
+      ],
+      "sha256": "163ff35b79e79b6128f4c2150bd659d0323c9fb899f3b254e2512016a2bc4d07"
+    },
+    "EX-5b": {
+      "file": "data/ex5b-content-grid.csv",
+      "rows": 9,
+      "columns": [
+        "cell",
+        "alpha",
+        "fragment_fraction_r",
+        "view_cut",
+        "receiver_1",
+        "receiver_2",
+        "test_seeds",
+        "A_U_scored_n",
+        "A_U_correct_s",
+        "A_U_success_pct",
+        "A_U_ci95_low_pct",
+        "A_U_ci95_high_pct",
+        "A_U_chance_pct",
+        "A_L_scored_n",
+        "A_L_correct_s",
+        "A_L_success_pct",
+        "A_L_ci95_low_pct",
+        "A_L_ci95_high_pct",
+        "A_L_chance_pct",
+        "round10_accuracy_pct",
+        "accuracy_ci95_low_pct",
+        "accuracy_ci95_high_pct",
+        "A_L_reference_round",
+        "A_L_Rec_references_per_receiver",
+        "A_L_snap_references_per_receiver"
+      ],
+      "sha256": "66c15240406ad0e72a6471117367c93ac367d7c3f0cbec8f0a885b78d72f434f"
+    },
+    "EX-6": {
+      "file": "data/ex6-fragkrum-summary.csv",
+      "rows": 29,
+      "columns": [
+        "cell",
+        "N",
+        "runs",
+        "policy",
+        "acc",
+        "acc_lo",
+        "acc_hi",
+        "infeasible_pct",
+        "infeasible_lo",
+        "infeasible_hi"
+      ],
+      "sha256": "3ad57b7d588620be3578e38ed76852780177d50a6de3eeea348ebe0e1d18f685"
+    },
+    "EX-7": {
+      "file": "data/ex7-wan-profile-summary.csv",
+      "rows": 4,
+      "columns": [
+        "profile",
+        "lane",
+        "covered_test_runs",
+        "configured_rtt_ms",
+        "configured_loss_ppm",
+        "first_host_egress_cap_Mbps",
+        "netem_complete_runs",
+        "netem_offered",
+        "netem_drops",
+        "netem_observed_drop_pct",
+        "netem_overload_drops",
+        "clock_empirical_cut_u_ms_max",
+        "clock_inside_RX_RAW_u_p99_ms_max",
+        "clock_inside_RX_RAW_time_coverage_mean",
+        "final_accuracy_pct_mean",
+        "mean_local_open_close_s_mean",
+        "release_to_cut_s_mean",
+        "launch_wall_s_mean",
+        "operator_overhead_s_mean",
+        "validation_wall_s_mean",
+        "inside_protocol_received_bytes_mean",
+        "archive_member_bytes_mean",
+        "scored_O1_targets",
+        "unscorable_O1",
+        "boundary_unscorable_O1"
+      ],
+      "sha256": "df8e02dbee596388c676f508c5db47829d13ef5278f799116de73332033d2a18"
+    },
+    "EX-8": {
+      "file": "data/ex8-model-cost-summary.csv",
+      "rows": 24,
+      "columns": [
+        "model",
+        "dataset",
+        "N",
+        "arm",
+        "n",
+        "elements",
+        "suffixes",
+        "queue_max",
+        "round_s",
+        "round_s_half",
+        "round_s_n",
+        "cpu_s_per_node_round",
+        "cpu_s_per_node_round_half",
+        "cpu_s_per_node_round_n",
+        "rss_peak_mib",
+        "rss_peak_mib_half",
+        "rss_peak_mib_n",
+        "rx_packets_per_node_round",
+        "rx_packets_per_node_round_half",
+        "rx_packets_per_node_round_n",
+        "fragment_count",
+        "fragment_count_half",
+        "fragment_count_n"
+      ],
+      "sha256": "848ecbab8a7b26d87e680ca011a8bcc61b22063192212083caae2adca2640199"
+    },
+    "EX-9": {
+      "file": "data/ex9-content-grid.csv",
+      "rows": 16,
+      "columns": [
+        "alpha",
+        "fragment_fraction_r",
+        "sigma",
+        "view_cut",
+        "test_seeds",
+        "A_U_scored_n",
+        "A_U_correct_s",
+        "A_U_success_pct",
+        "A_U_ci95_low_pct",
+        "A_U_ci95_high_pct",
+        "A_U_chance_pct",
+        "A_L_scored_n",
+        "A_L_correct_s",
+        "A_L_success_pct",
+        "A_L_ci95_low_pct",
+        "A_L_ci95_high_pct",
+        "A_L_chance_pct",
+        "round10_accuracy_pct",
+        "accuracy_ci95_low_pct",
+        "accuracy_ci95_high_pct",
+        "kept_matches_inside"
+      ],
+      "sha256": "4e07802951391944c3a5c5406d820674e9d49c0b9a36679fd71f14dfc2274c3b"
+    },
+    "EX-9b": {
+      "file": "data/ex9b-content-summary.csv",
+      "rows": 4,
+      "columns": [
+        "cell",
+        "lane",
+        "n_content_runs",
+        "n_final_accuracy_runs",
+        "final_honest_accuracy_mean_fraction",
+        "mean_inside_protocol_receive_bytes",
+        "A_U_honest_inside_s_over_n",
+        "A_U_honest_inside_chi_over_n",
+        "A_L_honest_inside_s_over_n",
+        "A_L_honest_inside_chi_over_n"
+      ],
+      "sha256": "6767ddf150101e60cebad013fdfbc5b65361aa1dce6392e2cbf94f9cd9db0c5b"
+    },
+    "EX-1": {
+      "file": "data/ex1-conformance-counts.csv",
+      "rows": 84,
+      "columns": [
+        "load",
+        "cell",
+        "metric",
+        "count"
+      ],
+      "sha256": "e90eb8f40ba2084d5d090f05fdf40f2c31529b9e9e5960c0653b6e1c05cc05f0"
+    },
+    "EX-9 bandwidth": {
+      "file": "data/ex9-bandwidth.csv",
+      "rows": 8,
+      "columns": [
+        "sigma",
+        "n_test_seeds",
+        "metric",
+        "mean",
+        "low",
+        "high"
+      ],
+      "sha256": "6932c6c9ad197690a341f1dfd44582f826bd826dd6f172f9ca92ccfb4c1e71b9"
+    },
+    "EX-3e availability": {
+      "file": "data/ex3e-availability.csv",
+      "rows": 4,
+      "columns": [
+        "cell",
+        "metric",
+        "unit",
+        "estimate",
+        "ci95_low",
+        "ci95_high",
+        "n_test_pairs"
+      ],
+      "sha256": "ae9fa1e893d454acf2cb2aaea466218bc69363be898d21b53bbc9cc26f94be97"
+    },
+    "EX-8 utility": {
+      "file": "data/ex8-learning-utility.csv",
+      "rows": 16,
+      "columns": [
+        "model",
+        "dataset",
+        "N",
+        "mix_mean",
+        "mix_half",
+        "mix_n",
+        "direct_mean",
+        "direct_half",
+        "direct_n",
+        "paired_diff_mean",
+        "paired_diff_half",
+        "pairs",
+        "max_abs_diff"
+      ],
+      "sha256": "882b0c9abedd3ecdc1d2dfd2a90a05cf6db096a3e3853024e54795494e79fbba"
+    },
+    "EX-8 baseline": {
+      "file": "data/ex8-fedstellar-summary.csv",
+      "rows": 12,
+      "columns": [
+        "dataset",
+        "N",
+        "mean",
+        "half",
+        "n"
+      ],
+      "sha256": "f866de11cf4a69bd099c68831ebd285d51a2ef2bfac65985e67f356104db3e56"
+    }
+  },
+  "offline_statistics": {
+    "S1": {
+      "path": "evaluation/stats_s1.py",
+      "source_path": "udfl/analysis/stats.py",
+      "commit": "06d10519d8b77709de9203443576d0de137b877d",
+      "sha256": "a0d7824d6d159d838488edf488efefade028ac840650a2982ad0b7348d465f9a"
+    },
+    "S2": {
+      "path": "evaluation/stats_s1.py",
+      "source_path": "udfl/analysis/stats.py",
+      "commit": "e24f584c74889e52b2213b3fc0a152c80657e880",
+      "sha256": "a0d7824d6d159d838488edf488efefade028ac840650a2982ad0b7348d465f9a"
+    },
+    "TE": {
+      "path": "evaluation/stats_s1.py",
+      "source_path": "udfl/analysis/stats.py",
+      "commit": "4cae826461c6fe7632307a71b091c71ff888f3b6",
+      "sha256": "a0d7824d6d159d838488edf488efefade028ac840650a2982ad0b7348d465f9a"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+cell,lane,n_content_runs,n_final_accuracy_runs,final_honest_accuracy_mean_fraction,mean_inside_protocol_receive_bytes,A_U_honest_inside_s_over_n,A_U_honest_inside_chi_over_n,A_L_honest_inside_s_over_n,A_L_honest_inside_chi_over_n
+ex9b-base-s0,L1,5,5,267683/750000,17481062917/5,14053/14400,1/12,27611/32400,1/12
+ex9b-base-s1,L2,5,5,169681/1500000,17487428069/5,37/1200,1/12,871/10800,1/12
+ex9b-robust-s0,L1,5,5,153203/1500000,3528691609,2159/3600,1/12,62/135,1/12
+ex9b-robust-s1,L2,5,5,61547/250000,17527273083/5,841/9600,1/12,371/3600,1/12

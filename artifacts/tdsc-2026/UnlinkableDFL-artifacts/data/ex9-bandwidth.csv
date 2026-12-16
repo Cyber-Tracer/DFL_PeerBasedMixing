@@ -1,0 +1,9 @@
+sigma,n_test_seeds,metric,mean,low,high
+0,5,send_bytes_per_node_round,11043728.470625,11036156.799909733,11051300.141340267
+0,5,model_origin_packets_per_node_round,192,192,192
+0.01,5,send_bytes_per_node_round,11081665.509375,11012712.783451542,11150618.235298458
+0.01,5,model_origin_packets_per_node_round,192,192,192
+0.1,5,send_bytes_per_node_round,11074082.0275,11013130.878204007,11135033.176795993
+0.1,5,model_origin_packets_per_node_round,192,192,192
+1,5,send_bytes_per_node_round,11118882.804375,11052925.508026492,11184840.100723509
+1,5,model_origin_packets_per_node_round,192,192,192
